@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="ld-bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0E4A72"/>
+      <stop offset="1" stop-color="#0B3A5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="url(#ld-bg)"/>
+  <!-- Pin lokasi -->
+  <path d="M24 6.5c-7.2 0-13 5.6-13 12.6 0 8.9 13 20.4 13 20.4s13-11.5 13-20.4c0-7-5.8-12.6-13-12.6Z" fill="#FFFFFF"/>
+  <!-- Layar kapal Pinisi -->
+  <path d="M22.8 10.5v11.3h-7.1l7.1-11.3Z" fill="#F2A900"/>
+  <path d="M24.6 9.2v12.6h7.6L24.6 9.2Z" fill="#1A8A7E"/>
+  <!-- Lambung kapal -->
+  <path d="M14.6 23.4h18.8l-2.6 3.9H17.2l-2.6-3.9Z" fill="#0B3A5B"/>
+  <!-- Gelombang pesisir -->
+  <path d="M9 41.5c2.5 0 2.5-1.8 5-1.8s2.5 1.8 5 1.8 2.5-1.8 5-1.8 2.5 1.8 5 1.8 2.5-1.8 5-1.8 2.5 1.8 5 1.8" stroke="#1A8A7E" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
